@@ -1,0 +1,6 @@
+{
+  "name": "Ajmeri Editor",
+  "description": "Local-first video and photo editor featuring trim, merge, audio mixing, text overlays, platform export presets, and batch photo processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
